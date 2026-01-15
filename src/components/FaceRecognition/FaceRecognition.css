@@ -1,0 +1,6 @@
+.bounding-box {
+  position: absolute;
+  border: 3px solid #149df2; /* visible border */
+  pointer-events: none;       /* so it doesn't block clicks */
+  box-sizing: border-box;
+}
